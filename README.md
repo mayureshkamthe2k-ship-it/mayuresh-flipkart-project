@@ -70,7 +70,7 @@ Business questions it answers:
 - 💾 Most common RAM configuration: 1,2,3,4,6,8,12
 - ⚙️ Highest-rated processor:Qualcomm,Mediatek
 - 🎨 Most popular color: Blue,black,white,silver
-- 💸 Discount vs. sales trend: 
+
 
 ## 📈 Skills Demonstrated
 Data cleaning · Data modelling · DAX · Dashboard design · KPI selection · Data storytelling · E-commerce analytics
@@ -83,7 +83,7 @@ Data cleaning · Data modelling · DAX · Dashboard design · KPI selection · D
 - ## Files
 - `Supply_Chain_Project.pbix`: the Power BI report
 - `supply_chain_data.csv`: the dataset
-- `dashboard.png`:()
+- `dashboard.png`:(https://github.com/mayureshkamthe2k-ship-it/mayuresh-flipkart-project/blob/main/Screenshot%202026-12-12%20202850.png).
 
 
 ## 👤 Author
